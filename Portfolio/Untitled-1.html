@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aria Blake | Graphic Designer</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 100px 10%;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    background: rgba(15,15,15,0.6);
+    z-index: 1000;
+}
+
+nav h2 {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ff4d5a;
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    line-height: 1.1;
+}
+
+.hero-text h1 span {
+    color: #ff4d5a;
+}
+
+.hero-text p {
+    margin: 20px 0;
+    color: #aaa;
+}
+
+.hero-text button {
+    padding: 12px 30px;
+    border: none;
+    background: #ff4d5a;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover {
+    background: #fff;
+    color: #000;
+}
+
+.hero-img {
+    width: 400px;
+    height: 500px;
+    background: linear-gradient(135deg,#ff4d5a,#6c63ff);
+    border-radius: 20px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* ===== ABOUT ===== */
+.about {
+    background: #181818;
+    border-radius: 30px;
+}
+
+.about p {
+    margin-top: 20px;
+    color: #bbb;
+    max-width: 800px;
+}
+
+/* ===== PORTFOLIO ===== */
+.portfolio-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+}
+
+.project {
+    position: relative;
+    height: 300px;
+    background: #222;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+}
+
+.project::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,transparent,rgba(0,0,0,0.8));
+    bottom: 0;
+    left: 0;
+}
+
+.project h3 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+}
+
+.contact button {
+    padding: 15px 40px;
+    background: transparent;
+    border: 2px solid #ff4d5a;
+    color: #ff4d5a;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #ff4d5a;
+    color: white;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    padding: 30px 10%;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-img {
+        margin-top: 40px;
+        width: 300px;
+        height: 380px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>ARIA.</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Work</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Creative <span>Graphic</span> Designer</h1>
+        <p>I craft visually compelling brand identities, digital experiences, and bold design systems that stand out in modern culture.</p>
+        <button>View My Work</button>
+    </div>
+    <div class="hero-img"></div>
+</section>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a passionate graphic designer with a love for typography, color theory, and creative storytelling. 
+        With 5+ years of experience, I help brands build strong visual identities that connect and inspire.
+    </p>
+</section>
+
+<section>
+    <h2>Selected Work</h2>
+    <div class="portfolio-grid">
+        <div class="project"><h3>Brand Identity</h3></div>
+        <div class="project"><h3>Social Campaign</h3></div>
+        <div class="project"><h3>Packaging Design</h3></div>
+        <div class="project"><h3>UI/UX Design</h3></div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Let's Work Together</h2>
+    <button>Contact Me</button>
+</section>
+
+<footer>
+    © 2026 Aria Blake — Graphic Designer. All Rights Reserved.
+</footer>
+
+</body>
+</html>
